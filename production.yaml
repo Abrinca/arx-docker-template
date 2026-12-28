@@ -4,6 +4,7 @@ services:
     env_file:
       - production.env
     container_name: arx
+    stop_grace_period: 150s  # give background jobs and databases time to stop cleanly
     ports:
       - "8080:8080" # nginx (HTTP)
       - "4443:4443" # nginx (HTTPS)

@@ -40,6 +40,7 @@ services:
     env_file:
       - production.env
     container_name: arx
+    stop_grace_period: 150s  # give background jobs and databases time to stop cleanly
     volumes:
       - ./arx_container:/data:z
 
